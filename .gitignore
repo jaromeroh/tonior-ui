@@ -2,7 +2,7 @@
 node_modules/
 
 # Build output
-dist/
+# dist/ - Comentado para permitir instalación desde GitHub
 
 # IDE
 .vscode/
